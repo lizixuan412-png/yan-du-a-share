@@ -1,0 +1,36 @@
+{
+  "source": "合成数据，仅测试",
+  "labels": {
+    "SIM1": "模拟甲",
+    "SIM2": "模拟乙"
+  },
+  "start": "2025-01-01",
+  "end": "2025-03-26",
+  "days": 60,
+  "comparison": [
+    {
+      "code": "SIM1",
+      "qfq_close": 111.222,
+      "observations": 61,
+      "return_5d_pct": 3.35,
+      "return_20d_pct": 6.19,
+      "return_60d_pct": 11.18,
+      "annualized_vol_pct": 18.33,
+      "max_drawdown_pct": -5.27,
+      "peak": "2025-01-13",
+      "trough": "2025-01-21"
+    },
+    {
+      "code": "SIM2",
+      "qfq_close": 94.598,
+      "observations": 61,
+      "return_5d_pct": -0.35,
+      "return_20d_pct": -2.81,
+      "return_60d_pct": -6.93,
+      "annualized_vol_pct": 17.77,
+      "max_drawdown_pct": -10.13,
+      "peak": "2025-01-01",
+      "trough": "2025-02-07"
+    }
+  ]
+}

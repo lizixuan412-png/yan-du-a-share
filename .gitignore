@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.env*
+.venv/
+reports/
+latest/
+.ruff_cache/
+*.log
+*.zip
